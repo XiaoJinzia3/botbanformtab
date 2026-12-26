@@ -8,10 +8,10 @@
         "BotBan contributors"
     ],
     "contact": {
-        "homepage": "https://github.com/maruohon/malilib",
-        "sources": "https://github.com/maruohon/malilib"
+        "homepage": "https://github.com/XiaoJinzia3/botbanformtab",
+        "sources": "https://github.com/XiaoJinzia3/botbanformtab"
     },
-    "license": "LGPL-3.0",
+    "license": "MIT",
     "icon": "assets/botban/icon.png",
     "environment": "client",
     "entrypoints": {

@@ -133,4 +133,4 @@ libs/
 
 ## 许可
 
-LGPL-3.0（与 masa 系列模组保持一致），详见源码文件头。
+[MIT License](LICENSE)。
