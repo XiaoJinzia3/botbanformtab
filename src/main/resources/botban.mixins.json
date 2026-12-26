@@ -1,0 +1,14 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "fi.dy.masa.botban.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "client": [
+        "MixinPlayerTabOverlay",
+        "MixinTeleportToPlayerMenuCategory",
+        "PlayerMenuItemAccessor"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

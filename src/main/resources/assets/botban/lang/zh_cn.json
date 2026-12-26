@@ -1,0 +1,12 @@
+{
+    "botban.gui.title.configs": "BotBan 配置",
+
+    "botban.config.generic.name.hideTabListBots": "屏蔽 Tab 列表中的机器人",
+    "botban.config.generic.comment.hideTabListBots": "在 Tab（玩家列表）界面中隐藏名字以下方任一前缀开头的玩家。",
+    "botban.config.generic.name.hideSpectatorMenuBots": "屏蔽旁观菜单中的机器人",
+    "botban.config.generic.comment.hideSpectatorMenuBots": "在旁观模式中键菜单（传送到玩家）里隐藏同样的玩家。",
+    "botban.config.generic.name.ignoreCase": "忽略大小写",
+    "botban.config.generic.comment.ignoreCase": "匹配前缀时忽略大小写，例如前缀 bot_ 也会匹配 Bot_。",
+    "botban.config.generic.name.botPrefixes": "机器人名字前缀",
+    "botban.config.generic.comment.botPrefixes": "名字以这些前缀开头的玩家会被视为机器人。\n默认：bot_"
+}

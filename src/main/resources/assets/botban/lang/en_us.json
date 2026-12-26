@@ -1,0 +1,12 @@
+{
+    "botban.gui.title.configs": "BotBan Configs",
+
+    "botban.config.generic.name.hideTabListBots": "Hide bots in the tab list",
+    "botban.config.generic.comment.hideTabListBots": "Removes players whose name starts with one of the prefixes below from the tab (player list) overlay.",
+    "botban.config.generic.name.hideSpectatorMenuBots": "Hide bots in the spectator menu",
+    "botban.config.generic.comment.hideSpectatorMenuBots": "Removes the same players from the spectator (middle click) teleport menu.",
+    "botban.config.generic.name.ignoreCase": "Ignore case",
+    "botban.config.generic.comment.ignoreCase": "Match the prefixes case-insensitively, so that \"Bot_\" is also matched by the \"bot_\" prefix.",
+    "botban.config.generic.name.botPrefixes": "Bot name prefixes",
+    "botban.config.generic.comment.botPrefixes": "Player names starting with any of these prefixes are treated as bots.\nDefault: bot_"
+}

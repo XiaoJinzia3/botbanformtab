@@ -1,0 +1,30 @@
+{
+    "schemaVersion": 1,
+    "id": "botban",
+    "version": "${version}",
+    "name": "BotBan",
+    "description": "A MaLiLib add-on that hides bot players (by configurable name prefixes) from the tab list and from the spectator teleport menu.",
+    "authors": [
+        "BotBan contributors"
+    ],
+    "contact": {
+        "homepage": "https://github.com/maruohon/malilib",
+        "sources": "https://github.com/maruohon/malilib"
+    },
+    "license": "LGPL-3.0",
+    "icon": "assets/botban/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "main": [
+            "fi.dy.masa.botban.BotBan"
+        ]
+    },
+    "mixins": [
+        "botban.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": "${fabricloader_range}",
+        "minecraft": "${minecraft_range}",
+        "malilib": "${malilib_range}"
+    }
+}

@@ -1,0 +1,16 @@
+# Build outputs
+/build/
+/run/
+/logs/
+/analysis/
+/tools/out/
+__pycache__/
+*.pyc
+
+# Third-party library jars (see README for download locations)
+/libs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
